@@ -1,0 +1,3 @@
+Eu aprendi sobre a história do Git, o motivo dele ter sido criado, quem foi o criador, como ele revolucionou tudo, sobre o surgimento do GitHub...
+Também aprendi como instalar o Git na minha máquina, fazendo as configurações iniciais.
+E por fim, aprendi sobre os principais comandos utilizados no Git, e as principais "palavras-chave" utilizadas na descrição de um commit, como forma de resumir aquela sua modificação.
